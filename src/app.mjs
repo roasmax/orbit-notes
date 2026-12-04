@@ -117,11 +117,11 @@ new MutationObserver(() => core.setOverlayOpen(!get('home-panel').hidden))
   .observe(get('home-panel'), {attributes: true, attributeFilter: ['hidden']});
 
 let recentPaths = [];
-try { const saved=JSON.parse(localStorage.getItem('second-brain-recent') || '[]'); if(Array.isArray(saved)) recentPaths=saved.filter(p=>typeof p==='string').slice(0,8); } catch { /* storage blocked: start empty */ }
+try { const saved=JSON.parse(localStorage.getItem('orbit-notes-recent') || '[]'); if(Array.isArray(saved)) recentPaths=saved.filter(p=>typeof p==='string').slice(0,8); } catch { /* storage blocked: start empty */ }
 function rememberPage(index) {
   const path=nodes[index].path;
   recentPaths=[path,...recentPaths.filter(p=>p!==path)].slice(0,8);
-  try {localStorage.setItem('second-brain-recent',JSON.stringify(recentPaths));} catch { /* storage blocked: not remembered */ }
+  try {localStorage.setItem('orbit-notes-recent',JSON.stringify(recentPaths));} catch { /* storage blocked: not remembered */ }
 }
 function homePageButton(index, subtitle, query = '') {
   const button=document.createElement('button');button.type='button';

@@ -61,8 +61,8 @@ try {
   // ---- plugin load ----
   {
     const { plugin } = await setup('nested');
-    check('plugin: view, ribbon icon and command registered', plugin.views.has('orbit-notes') && plugin.ribbon?.title === 'Open black hole map'
-      && plugin.commands.some(c => c.id === 'open-map' && c.name === 'Open black hole map'));
+    check('plugin: view, ribbon icon and command registered', plugin.views.has('orbit-notes') && plugin.ribbon?.title === 'Open Orbit Notes'
+      && plugin.commands.some(c => c.id === 'open-map' && c.name === 'Open Orbit Notes'));
     check('plugin: default settings', JSON.stringify(plugin.settings) === JSON.stringify({ clusterMode: 'auto', maxNotes: 500, excludedFolders: [], showUnlinked: true, chartColor: "" }), JSON.stringify(plugin.settings));
     plugin.unload();
   }

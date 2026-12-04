@@ -31,7 +31,7 @@ export class BlackHoleView extends ItemView {
   }
 
   getDisplayText(): string {
-    return 'Black hole map';
+    return 'Orbit Notes';
   }
 
   getIcon(): string {

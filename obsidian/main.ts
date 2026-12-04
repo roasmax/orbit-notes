@@ -8,8 +8,8 @@ export default class BlackHolePlugin extends Plugin {
   async onload(): Promise<void> {
     await this.loadSettings();
     this.registerView(VIEW_TYPE, leaf => new BlackHoleView(leaf, this));
-    this.addRibbonIcon('orbit', 'Open black hole map', () => this.openMap());
-    this.addCommand({id: 'open-map', name: 'Open black hole map', callback: () => this.openMap()});
+    this.addRibbonIcon('orbit', 'Open Orbit Notes', () => this.openMap());
+    this.addCommand({id: 'open-map', name: 'Open Orbit Notes', callback: () => this.openMap()});
     this.addSettingTab(new BlackHoleSettingTab(this.app, this));
   }
 

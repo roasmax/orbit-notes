@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:;">
-<title>Second Brain · 3D map</title>
+<title>Orbit Notes · 3D map</title>
 <style>
 :root {
   color-scheme: dark;
@@ -348,7 +348,7 @@ h1#brand::before { display: none; }
 <main>
   <header>
     <div id="brand-block">
-      <h1 id="brand">Second Brain</h1>
+      <h1 id="brand">Orbit Notes</h1>
       <p id="brand-sub"><span id="owner">Demo Brain</span><span class="dot" aria-hidden="true">·</span><span id="fps" title="Frames per second" aria-label="Frames per second">– fps</span></p>
     </div>
     <button id="home-nav" type="button" aria-controls="home-panel">Home</button>
@@ -2357,11 +2357,11 @@ new MutationObserver(() => core.setOverlayOpen(!get('home-panel').hidden))
   .observe(get('home-panel'), {attributes: true, attributeFilter: ['hidden']});
 
 let recentPaths = [];
-try { const saved=JSON.parse(localStorage.getItem('second-brain-recent') || '[]'); if(Array.isArray(saved)) recentPaths=saved.filter(p=>typeof p==='string').slice(0,8); } catch { /* storage blocked: start empty */ }
+try { const saved=JSON.parse(localStorage.getItem('orbit-notes-recent') || '[]'); if(Array.isArray(saved)) recentPaths=saved.filter(p=>typeof p==='string').slice(0,8); } catch { /* storage blocked: start empty */ }
 function rememberPage(index) {
   const path=nodes[index].path;
   recentPaths=[path,...recentPaths.filter(p=>p!==path)].slice(0,8);
-  try {localStorage.setItem('second-brain-recent',JSON.stringify(recentPaths));} catch { /* storage blocked: not remembered */ }
+  try {localStorage.setItem('orbit-notes-recent',JSON.stringify(recentPaths));} catch { /* storage blocked: not remembered */ }
 }
 function homePageButton(index, subtitle, query = '') {
   const button=document.createElement('button');button.type='button';

@@ -19,7 +19,7 @@ Examples:
   Mac / Linux:  node scripts/import-markdown.mjs ~/Documents/Notes --owner "Your Name" --open
 
 Options:
-  --owner "Name"     name shown under the heading (default "Second Brain")
+  --owner "Name"     name shown under the heading (default "Orbit Notes")
   --out file.html    where to save the map (default my-brain.html)
   --open             open the map in your browser when it's done
   --cluster MODE     how notes are grouped: auto, folders, tags or links (default auto)
@@ -62,7 +62,7 @@ if (!existsSync(root)) {
     : 'Check the spelling, and put the path in "quotes" if it has spaces.'));
 }
 if (!statSync(root).isDirectory()) fail(`${root} is a file, not a folder. Give the folder that holds your .md notes.`);
-const owner = opts.owner ?? 'Second Brain';
+const owner = opts.owner ?? 'Orbit Notes';
 const outPath = resolve(cleanPath(opts.out ?? 'my-brain.html'));
 const maxNotes = Math.max(1, Number(opts.max ?? 500) || 500);
 const jsonOut = opts.json && resolve(cleanPath(opts.json));

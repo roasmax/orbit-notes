@@ -10,7 +10,7 @@ export function assemble(graph) {
   for (const key of ['nodes', 'edges', 'regions']) {
     if (!graph[key]) throw new Error(`graph is missing "${key}"`);
   }
-  const owner = String(graph.owner ?? 'Second Brain')
+  const owner = String(graph.owner ?? 'Orbit Notes')
     .replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   const data = JSON.stringify({ nodes: graph.nodes, edges: graph.edges, regions: graph.regions })
     .replace(/</g, '\\u003c');
