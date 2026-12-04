@@ -4,7 +4,7 @@ import { DashboardPanel } from './dashboard-panel';
 import type BlackHolePlugin from './main';
 import { buildVaultGraph } from './vault-graph';
 
-export const VIEW_TYPE = 'second-brain-black-hole';
+export const VIEW_TYPE = 'orbit-notes';
 
 export class BlackHoleView extends ItemView {
   // Not a navigable view: opening a note never replaces the map in this tab.

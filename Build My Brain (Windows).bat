@@ -6,7 +6,7 @@ title Build My Brain
 cd /d "%~dp0"
 
 echo.
-echo  Second Brain Black Hole: build a 3D map of your notes
+echo  Orbit Notes: build a 3D map of your notes
 echo  -----------------------------------------------------
 echo.
 

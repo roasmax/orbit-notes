@@ -7,7 +7,7 @@ Paste the prompt below into [Claude](https://claude.ai) (Claude Code or the desk
 Your notes stay on your computer. Nothing in this prompt uploads them anywhere.
 
 ```
-I want to build a personal "second brain" pipeline around the open-source viewer at https://github.com/williamwasen/second-brain-black-hole. The viewer turns a folder of Markdown notes into a 3D black-hole map (one HTML file, runs locally). I am not a programmer, so explain things plainly and walk me through each step.
+I want to build a personal "second brain" pipeline around the open-source viewer at https://github.com/roasmax/orbit-notes. The viewer turns a folder of Markdown notes into a 3D black-hole map (one HTML file, runs locally). I am not a programmer, so explain things plainly and walk me through each step.
 
 First, read the repo's README.md so you understand what the viewer and its importer (scripts/import-markdown.mjs) expect. Then ask me, in one short message:
 1. Where my notes live today (Obsidian, Notion, Apple Notes, Google Drive, plain files, AI chat exports, something else).
