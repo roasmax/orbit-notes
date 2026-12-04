@@ -1,6 +1,6 @@
 {
   "name": "orbit-notes",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "A 3D black-hole map of your notes. One HTML file or an Obsidian plugin, runs on the GPU.",
   "type": "module",
   "license": "MIT",
