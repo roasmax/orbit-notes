@@ -78,9 +78,13 @@ get('search').addEventListener('keydown', event => {
 document.addEventListener('keydown', event => {
   if (event.key !== '/' || event.target.matches('input, select, textarea')) return;
   event.preventDefault();
+  openSearch();
+});
+function openSearch() {
   setPanelOpen(true);
   get('search').focus();
-});
+}
+get('search-button').addEventListener('click', openSearch);
 const clusters = Object.keys(regions).map(name => ({name}));
 const ideas = [];
 nodes.forEach((node, page) => (node.ideas || []).forEach((title, k) => ideas.push({page, k, title})));

@@ -84,6 +84,7 @@ Options:
 - Click a star to read the note.
 - Click a group's name to fly to it. **← All groups** or Esc goes back.
 - Click **Home** or the black hole for a dashboard: note and link counts, notes updated per day, and your most connected notes.
+- Press / or click the search button to find a note by title or text. Home also has a search box.
 
 ## Obsidian plugin
 
